@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodoro Planner</title>
+<link rel="stylesheet" href="../Pomodoro Planner/styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Pomodoro Planner</h1>
+
+  <!-- Switch Light/Dark Mode -->
+  <div class="mode-toggle">
+    <label for="modeSwitch">Modo Escuro:</label>
+    <input type="checkbox" id="modeSwitch">
+  </div>
+
+  <!-- Input de nova tarefa -->
+  <div class="input-group">
+    <input type="text" id="taskInput" placeholder="Nova tarefa">
+    <input type="time" id="taskTime">
+    <button id="addBtn">Adicionar</button>
+  </div>
+
+  <!-- Filtros -->
+  <div class="filters">
+    <button data-filter="all">Todas</button>
+    <button data-filter="active">Ativas</button>
+    <button data-filter="completed">Concluídas</button>
+    <button id="clearBtn">Limpar tudo</button>
+  </div>
+
+  <!-- Lista de tarefas -->
+  <ul id="taskList"></ul>
+</div>
+
+<!-- JS externo -->
+<script src="../Pomodoro Planner/script.js"></script>
+</body>
+</html>
